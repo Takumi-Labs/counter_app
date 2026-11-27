@@ -1,4 +1,5 @@
 import { setState } from "react";
+import "./App.css";
 
 function App() {
   const [num, setNum] = setState(0);
